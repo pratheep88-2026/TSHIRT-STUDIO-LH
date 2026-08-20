@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | T Shirt Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="checkout">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>Secure checkout with Cash on Delivery</span>
+        <span>7-day returns available</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo"><span class="logo-mark">TS</span> <span>T Shirt Studio</span></a>
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" data-search placeholder="Search for t-shirts, colors, types..." aria-label="Search products" />
+        </div>
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="shop.html">Shop</a>
+          <a class="nav-link" href="shop.html">Categories</a>
+          <a class="nav-link" href="shop.html">Offers</a>
+          <a class="nav-link" data-nav="track" href="track-order.html">Track Order</a>
+        </nav>
+        <div class="header-actions">
+          <div class="account-box">👤 Account</div>
+          <a class="icon-btn" href="wishlist.html">♥ <span class="badge hidden" data-count="wishlist">0</span></a>
+          <a class="icon-btn" href="cart.html">🛒 <span class="badge hidden" data-count="cart">0</span></a>
+        </div>
+        <button class="mobile-menu icon-btn" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <div class="page-banner">
+      <div class="container page-banner-inner">
+        <div>
+          <div class="breadcrumbs">Home / <a href="cart.html">Cart</a> / <strong>Checkout</strong></div>
+          <h1 style="margin: 8px 0 0;">Checkout</h1>
+        </div>
+      </div>
+    </div>
+
+    <main class="page-shell">
+      <div class="container">
+        <div class="checkout-grid">
+          <div>
+            <div class="form-section">
+              <h2>Customer Information</h2>
+              <form id="checkoutForm">
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" required />
+                </div>
+                <div class="form-group">
+                  <label for="mobile">Mobile Number *</label>
+                  <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" />
+                </div>
+
+                <h3 style="margin: 24px 0 16px;">Delivery Address</h3>
+                <div class="form-group">
+                  <label for="address">Street Address *</label>
+                  <input type="text" id="address" name="address" placeholder="Building, street name" required />
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="houseNumber">House/Apt Number *</label>
+                    <input type="text" id="houseNumber" name="houseNumber" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="area">Area *</label>
+                    <input type="text" id="area" name="area" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" name="city" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="state">State *</label>
+                    <input type="text" id="state" name="state" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="pincode">Pincode *</label>
+                  <input type="text" id="pincode" name="pincode" placeholder="6-digit pincode" maxlength="6" required />
+                </div>
+
+                <h3 style="margin: 24px 0 16px;">Payment Method</h3>
+                <div class="payment-options">
+                  <label class="radio-option">
+                    <input type="radio" name="paymentMethod" value="COD" checked />
+                    <span>💰 Cash on Delivery (COD)</span>
+                    <small>Pay when order arrives at your doorstep</small>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="paymentMethod" value="Online" disabled />
+                    <span>💳 Online Payment (Demo - Coming Soon)</span>
+                    <small>Card, UPI, Wallet</small>
+                  </label>
+                </div>
+
+                <button type="submit" class="primary-btn" style="width: 100%; margin-top: 24px; padding: 14px;">Place COD Order</button>
+              </form>
+            </div>
+          </div>
+          <div class="checkout-aside">
+            <div id="checkoutSummary"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>T Shirt Studio</h4>
+          <p>Premium everyday essentials designed for style, comfort, and confidence.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Contact Us</li>
+            <li>Customer Service</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li>Shipping Information</li>
+            <li>Return Policy</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="track-order.html">Track Order</a></li>
+            <li>Instagram</li>
+            <li>Facebook</li>
+            <li>Twitter</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 T Shirt Studio</span>
+        <span>Made for modern comfort</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

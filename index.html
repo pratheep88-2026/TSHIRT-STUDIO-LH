@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>T Shirt Studio | Style That Fits You</title>
+    <meta name="description" content="Modern premium t-shirt shopping experience with stylish essentials, discounts, and seamless checkout." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>Free delivery on orders above ₹999</span>
+        <span>New arrivals: Printed tees, polos and premium basics</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">TS</span>
+          <span>T Shirt Studio</span>
+        </a>
+
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" data-search placeholder="Search for t-shirts, colors, types..." aria-label="Search products" />
+        </div>
+
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="shop.html">Shop</a>
+          <a class="nav-link" href="shop.html">Categories</a>
+          <a class="nav-link" href="shop.html">Offers</a>
+          <a class="nav-link" data-nav="track" href="track-order.html">Track Order</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="account-box">👤 Account</div>
+          <a class="icon-btn" href="wishlist.html" aria-label="Wishlist">
+            ♥ <span class="badge hidden" data-count="wishlist">0</span>
+          </a>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">
+            🛒 <span class="badge hidden" data-count="cart">0</span>
+          </a>
+        </div>
+
+        <button class="mobile-menu icon-btn" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Fresh essentials • Premium fit</span>
+            <h1>Style That Fits You</h1>
+            <p>Discover premium cotton tees, modern v-necks, and polished polo silhouettes designed for everyday confidence and effortless comfort.</p>
+            <div class="hero-actions">
+              <a href="shop.html" class="primary-btn">Shop Now</a>
+              <a href="shop.html" class="secondary-btn">Explore Collection</a>
+            </div>
+            <div class="promo-grid">
+              <div class="promo-box">
+                <div>
+                  <small>Everyday</small>
+                  <strong>Premium Cotton</strong>
+                </div>
+                <span>✓</span>
+              </div>
+              <div class="promo-box">
+                <div>
+                  <small>Comfort</small>
+                  <strong>Soft Feel</strong>
+                </div>
+                <span>✓</span>
+              </div>
+              <div class="promo-box">
+                <div>
+                  <small>Style</small>
+                  <strong>Relaxed Fit</strong>
+                </div>
+                <span>✓</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card">
+              <span class="badge-pill">New Collection</span>
+              <img src="/images/products/crew-neck/crew-neck-red.jpg" alt="Red T-shirt promotional image" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Featured Products</h2>
+            <a href="shop.html">View all</a>
+          </div>
+          <div class="card-grid" id="featuredProducts"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Best Sellers</h2>
+            <a href="shop.html">Shop trending</a>
+          </div>
+          <div class="card-grid" id="bestSellers"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container offer-banner">
+          <div class="offer-card">
+            <span class="eyebrow" style="background: rgba(255,255,255,0.1); color: white;">Weekend Special</span>
+            <h3>Up to 50% Off</h3>
+            <p>Build your wardrobe with premium basics and statement tees designed for comfort and modern style.</p>
+            <div class="offer-badges">
+              <span>Free delivery</span>
+              <span>Easy returns</span>
+              <span>Cash on Delivery</span>
+            </div>
+          </div>
+          <div class="flash-box">
+            <span class="eyebrow">Why shoppers love us</span>
+            <ul>
+              <li>Soft-touch cotton for all-day comfort</li>
+              <li>Refined fits that work for every lifestyle</li>
+              <li>Color variants crafted to match your mood</li>
+              <li>Quick fulfillment and secure checkout</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Recently viewed</h2>
+            <a href="shop.html">Keep exploring</a>
+          </div>
+          <div class="card-grid" id="recentlyViewed"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>T Shirt Studio</h4>
+          <p>Premium everyday essentials with clean fits, premium materials, and standout comfort for every day.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Contact Us</li>
+            <li>Customer Service</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li>Shipping Information</li>
+            <li>Return Policy</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="track-order.html">Track Order</a></li>
+            <li>Instagram</li>
+            <li>Facebook</li>
+            <li>Twitter</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 T Shirt Studio. All rights reserved.</span>
+        <span>Made for premium everyday style</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

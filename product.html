@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product | T Shirt Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="product">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>Free delivery on orders above ₹999</span>
+        <span>Cash on Delivery available</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo"><span class="logo-mark">TS</span> <span>T Shirt Studio</span></a>
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" data-search placeholder="Search for t-shirts, colors, types..." aria-label="Search products" />
+        </div>
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="shop.html">Shop</a>
+          <a class="nav-link" href="shop.html">Categories</a>
+          <a class="nav-link" href="shop.html">Offers</a>
+          <a class="nav-link" data-nav="track" href="track-order.html">Track Order</a>
+        </nav>
+        <div class="header-actions">
+          <div class="account-box">👤 Account</div>
+          <a class="icon-btn" href="wishlist.html">♥ <span class="badge hidden" data-count="wishlist">0</span></a>
+          <a class="icon-btn" href="cart.html">🛒 <span class="badge hidden" data-count="cart">0</span></a>
+        </div>
+        <button class="mobile-menu icon-btn" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <div class="container">
+        <div class="breadcrumbs" style="margin: 16px 0;">Home / <a href="shop.html">Shop</a> / <strong>Product</strong></div>
+        <div id="productDetail"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>T Shirt Studio</h4>
+          <p>Premium everyday essentials designed for style, comfort, and confidence.</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Contact Us</li>
+            <li>Customer Service</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li>Shipping Information</li>
+            <li>Return Policy</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="track-order.html">Track Order</a></li>
+            <li>Instagram</li>
+            <li>Facebook</li>
+            <li>Twitter</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 T Shirt Studio</span>
+        <span>Made for modern comfort</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
